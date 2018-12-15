@@ -1,6 +1,6 @@
 ## About Campaign: 
 
-The government of India launched a campaign with the initial investment of 100 Crore INR (US$14 million) to generate awareness and improve the efficiency of welfare services intended for girls. It mainly targets the six states of India i.e.Uttar Pradesh, Haryana, Uttarakhand, Punjab, Bihar, and Delhi.
+The government of India launched a campaign with the initial investment of 100 Crore INR (US$14 million) to generate awareness and improve the efficiency of welfare services intended for girls. It mainly targets the six states of India i.e._Uttar Pradesh, Haryana, Uttarakhand, Punjab, Bihar, and Delhi_.
 
 ## Why this Campaign:
 
@@ -8,8 +8,8 @@ According to census data, the child gender ratio in India was 927 girls per 1,00
 
 ## BUT Few doubts: 
   
-1. What were the criteria to select those 6 states? There are many other states having a worse situation than these states. As per the census data 2011, states like Bihar(917), Rajasthan(928), J&K(888), Sikkim(889) having less sex ratio index than the states selected for the campaign. 
-I can understand there could be many reasons like state givernment support to centre, insignificant total population etc.But, I think there should be more big good reasons behind this. It will interesting to know those reationale behind this.
+1. **What were the criteria to select those 6 states?** There are many other states having a worse situation than these states. As per the census data 2011, states like Bihar(917), Rajasthan(928), J&K(888), Sikkim(889) having less sex ratio index than the states selected for the campaign. 
+I can understand there could be many reasons like state government support to centre, insignificant total population etc. But, I think there should be more big good reasons behind this. It will interesting to know those reationale behind this.
 
-2. **Surprisingly, In most of highly populated states, towns have lesser sex ratio index than Villages**. Is it because foeticide is less in village due to less technological advancement? I think this can be a good finding to help in selecting potential areas for such campaigns and deciding policies to solve the issues. 
+2. **Surprisingly, In most of the highly populated states, towns have lesser sex ratio index than Villages**. Is it because foeticide is less in the village due to less technological advancement? I think this can be a good finding to help in selecting potential areas for such campaigns and deciding policies to solve the issues. 
 
